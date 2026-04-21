@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+my_model/
+results/
+
+*.bin
+*.pt
+*.pth
+*.safetensors
